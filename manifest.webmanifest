@@ -1,0 +1,11 @@
+{
+  "name": "붕어빵타이쿤3",
+  "short_name": "붕어빵3",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [{ "src": "icon.png", "sizes": "192x192", "type": "image/png" }]
+}
