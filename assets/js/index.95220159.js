@@ -1,0 +1,1 @@
+(()=>{"use strict";try{const e=localStorage.getItem("wipi.deviceId");e&&(document.getElementById("device").textContent="이 기기 고유값 "+e.slice(0,8))}catch(e){}})();
